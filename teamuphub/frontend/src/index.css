@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 20% 98%;
+  --foreground: 224 71% 4%;
+  --card: 0 0% 100% / 0.7;
+  --card-foreground: 224 71% 4%;
+  --primary: 251 78% 60%;
+  --primary-foreground: 210 20% 98%;
+  --secondary: 262 83% 70%;
+  --secondary-foreground: 210 20% 98%;
+  --muted: 217 32% 91%;
+  --muted-foreground: 215 20% 45%;
+  --accent: 192 90% 53%;
+  --accent-foreground: 210 20% 98%;
+}
+
+.dark {
+  --background: 224 71% 4%;
+  --foreground: 210 20% 98%;
+  --card: 224 71% 6% / 0.55;
+  --card-foreground: 210 20% 98%;
+  --primary: 251 78% 71%;
+  --primary-foreground: 224 71% 4%;
+  --secondary: 262 83% 70%;
+  --secondary-foreground: 224 71% 4%;
+  --muted: 223 47% 11%;
+  --muted-foreground: 215 20% 65%;
+  --accent: 192 90% 53%;
+  --accent-foreground: 224 71% 4%;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+
+.glass {
+  background-image: theme('backgroundImage.gradient-glass');
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.08);
+}
